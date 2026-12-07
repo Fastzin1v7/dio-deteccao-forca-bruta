@@ -1,0 +1,9 @@
+segundo,servico,conta,resultado
+0,web,conta_demo_a,falha
+8,web,conta_demo_a,falha
+15,web,conta_demo_a,falha
+22,web,conta_demo_a,falha
+29,web,conta_demo_a,falha
+40,smb,conta_demo_b,falha
+50,smb,conta_demo_b,sucesso
+65,ftp,conta_demo_a,falha
