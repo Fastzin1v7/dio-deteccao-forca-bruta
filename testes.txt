@@ -1,0 +1,10 @@
+test_amostra (test_detector.TestDetector.test_amostra) ... ok
+test_falhas_expiram (test_detector.TestDetector.test_falhas_expiram) ... ok
+test_limiar_e_fronteira_inclusiva (test_detector.TestDetector.test_limiar_e_fronteira_inclusiva) ... ok
+test_servicos_e_contas_independentes (test_detector.TestDetector.test_servicos_e_contas_independentes) ... ok
+test_sucesso_encerra_sequencia (test_detector.TestDetector.test_sucesso_encerra_sequencia) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
